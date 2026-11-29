@@ -1,0 +1,57 @@
+# TMDb, a movie: what was searched for over the whole width; under it the description with its pager, the details
+# (screenpart_MovieDetails), the cover
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: [850, 25, "*", 15, 480]
+    rows: [60, "*"]
+    body:
+      - row:
+          # what was searched for
+          - cell:
+              colspan: 5
+              children:
+                - widget:
+                    font: "$md_title_large"
+                    foregroundColor: "md_key_yellow"
+                    name: "searchinfo"
+                    transparent: "1"
+      - row:
+          # the list or the description, its pager
+          - cell:
+              children:
+                - widget:
+                    font: "$md_body_small"
+                    name: "fulldescription"
+                    position: "0,0"
+                    scrollbarMode: "showNever"
+                    size: "e,e-35"
+                    transparent: "1"
+                - widget:
+                    addon: "COCPager"
+                    backgroundColor: "md_surface"
+                    conditional: "fulldescription"
+                    connection: "fulldescription"
+                    position: "0,e-25"
+                    size: "e,25"
+                    transparent: "1"
+          - cell: {}
+          # the details of the movie
+          - cell:
+              children:
+                - xmlinc:
+                    file: "screenpart_MovieDetails.ymlinc"
+                    position: "0,130"
+          - cell: {}
+          # the cover
+          - cell:
+              children:
+                - widget:
+                    alphatest: "blend"
+                    cornerRadius: "$radius_poster_large"
+                    name: "cover"
+                    position: "0,0"
+                    scale: "1"
+                    size: "480,720"

@@ -1,0 +1,70 @@
+# TMDb, the search: what was searched for over the whole width; under it the list of what was found with its pager,
+# the cover with the TMDb logo under it
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: [1350, "*", 480]
+    rows: [60, "*"]
+    body:
+      - row:
+          # what was searched for
+          - cell:
+              colspan: 3
+              children:
+                - widget:
+                    font: "$md_title_large"
+                    foregroundColor: "md_key_yellow"
+                    name: "searchinfo"
+                    transparent: "1"
+      - row:
+          # the list or the description, its pager
+          - cell:
+              children:
+                - widget:
+                    backgroundColorSelected: "$backgroundColorSelected"
+                    foregroundColorSelected: "$foregroundColorSelected"
+                    itemCornerRadiusSelected: "$radius_item"
+                    position: "0,0"
+                    render: "Listbox"
+                    size: "e,eval(($height-60)/$list_item_height*$list_item_height)"
+                    source: "list"
+                    children:
+                      - convert:
+                          type: "COCTemplatedMultiContentEx"
+                          cell:
+                            itemHeight: $list_item_height
+                            fonts:
+                              - "$md_body_large"
+                            fields:
+                              - text:
+                                  position: "10,0"
+                                  size: "e-20,45"
+                                  font: "$md_body_large"
+                                  flags: RT_HALIGN_LEFT|RT_VALIGN_CENTER
+                                  value: 0
+                - widget:
+                    addon: "COCPager"
+                    backgroundColor: "md_surface"
+                    conditional: "pages"
+                    connection: "pages"
+                    position: "0,e-25"
+                    size: "e,25"
+                    transparent: "1"
+          - cell: {}
+          # the cover
+          - cell:
+              children:
+                - widget:
+                    cornerRadius: "$radius_poster_large"
+                    name: "cover"
+                    position: "0,0"
+                    scale: "1"
+                    size: "480,720"
+                - ePixmap:
+                    alphatest: "blend"
+                    pixmap: "~/../images/tmdb.png"
+                    position: "center,745"
+                    scale: "1"
+                    size: "350,30"

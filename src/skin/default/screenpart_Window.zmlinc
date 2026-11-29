@@ -1,3 +1,4 @@
+# the frame of a window: its base (the canvas) and its header; the footer (the buttons) at the bottom, window_inset_x inside the window
 screen:
   frame: "true"
   name: "Window"
@@ -10,5 +11,5 @@ screen:
         position: "0,0"
     - xmlinc:
         file: "screenpart_WindowFooter.ymlinc"
-        position: "$window_inset_x,$height-68"
-        size: "$width-2*$window_inset_x,62"
+        position: "$window_inset_x,$height-62-6"
+        size: "$width-$window_inset_x-$window_inset_x,62"

@@ -1,0 +1,7 @@
+<param name="width"/>
+<param name="height"/>
+<widget font="$md_title_large" foregroundColor="md_key_yellow" name="searchinfo" position="0,0" size="eval(850+25+$width-850-25-25-480+25+480),60" transparent="1"/>
+<widget font="$md_body_small" name="fulldescription" position="0,60" scrollbarMode="showNever" size="850,eval($height-60-35)" transparent="1"/>
+<widget addon="COCPager" backgroundColor="md_surface" conditional="fulldescription" connection="fulldescription" position="0,eval(60+$height-60-25)" size="850,25" transparent="1"/>
+<xmlinc file="screenpart_MovieDetails.xmlinc" position="875,190"/>
+<widget alphatest="blend" cornerRadius="$radius_poster_large" name="cover" position="eval(850+25+$width-850-25-25-480+25),60" scale="1" size="480,720"/>

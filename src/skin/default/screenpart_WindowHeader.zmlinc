@@ -1,0 +1,32 @@
+# the header of a window, 2 px under its top edge and window_inset_x inside it: the screen header (its image, its title, its path) on its
+# canvas, the clock at the end
+- table:
+    width: "$width"
+    columns: ["$window_inset_x", "*", 120, "$window_inset_x"]
+    rows: [2, "$window_header_height-2"]
+    body:
+      - row:
+          - cell: {colspan: 4}
+      - row:
+          - cell: {}
+          # the screen header on its canvas (1 px lower)
+          - cell:
+              children:
+                - eLabel:
+                    backgroundColor: "md_surface_container_high"
+                    position: "0,1"
+                    size: "e,e"
+                    zPosition: "19"
+                - widget:
+                    addon: "ScreenHeader"
+                    connection: "Image,Title,ScreenPath"
+          # the clock
+          - cell:
+              children:
+                - xmlinc:
+                    file: "screenpart_Clock.ymlinc"
+                    position: "0,0"
+                    size: "e,e"
+                    clock_background: "md_surface_container_low"
+                    clock_font: "$md_headline_small_emphasized"
+          - cell: {}
