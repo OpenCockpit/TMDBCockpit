@@ -1,6 +1,8 @@
 screen:
   name: "WindowFooter"
   children:
+    - param: {name: "width"}
+    - param: {name: "height"}
     - widget:
         addon: "ScreenButtonsBar"
         connection: "key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0"

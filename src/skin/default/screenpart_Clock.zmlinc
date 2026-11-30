@@ -1,3 +1,7 @@
+- param: {name: "width"}
+- param: {name: "height"}
+- param: {name: "clock_background"}
+- param: {name: "clock_font"}
 - widget:
     backgroundColor: "$clock_background"
     font: "$clock_font"

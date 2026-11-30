@@ -1,5 +1,7 @@
 # the header of a window, 2 px under its top edge and window_inset_x inside it: the screen header (its image, its title, its path) on its
 # canvas, the clock at the end
+- param: {name: "width"}
+- param: {name: "height"}
 - table:
     width: "$width"
     columns: ["$window_inset_x", "*", 120, "$window_inset_x"]
@@ -26,7 +28,8 @@
                 - xmlinc:
                     file: "screenpart_Clock.ymlinc"
                     position: "0,0"
-                    size: "e,e"
+                    width: "e"
+                    height: "e"
                     clock_background: "md_surface_container_low"
                     clock_font: "$md_headline_small_emphasized"
           - cell: {}

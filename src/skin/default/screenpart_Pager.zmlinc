@@ -5,6 +5,8 @@
 # when a skin does not say). A list with more pages says so with pager_max_pages= on the xmlinc of its indicator, for that indicator only.
 - param: {name: "connection"}
 - param: {name: "pager_max_pages", default: "20"}
+- param: {name: "width"}
+- param: {name: "height"}
 
 - widget:
     addon: "Pager"

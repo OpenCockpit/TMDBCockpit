@@ -1,11 +1,12 @@
 screen:
-  name: "ScreenMovie"
+  name: "ScreenPerson"
   position: "fill"
   children:
     - xmlinc:
         file: "screenpart_Window.ymlinc"
         position: "center"
-        size: "$window_full_width,$window_full_height"
+        width: "$window_full_width"
+        height: "$window_full_height"
         window_inset_x: "$window_full_body_x"
     - widget:
         cornerRadius: "$radius_window_inner"
@@ -23,7 +24,7 @@ screen:
         transparent: "0"
         zPosition: "-1"
     - xmlinc:
-        file: "screenpart_ScreenMovieBody.ymlinc"
+        file: "screenpart_ScreenPersonBody.ymlinc"
         position: "$window_full_body_x,$window_full_body_y"
         width: "$window_full_body_width"
         height: "$window_full_body_height"

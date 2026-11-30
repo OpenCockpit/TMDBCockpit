@@ -3,13 +3,21 @@ screen:
   frame: "true"
   name: "Window"
   children:
+    - param: {name: "width"}
+    - param: {name: "height"}
+    - param: {name: "window_inset_x"}
     - xmlinc:
         file: "screenpart_WindowBase.ymlinc"
         position: "0,0"
+        width: "$width"
+        height: "$height"
     - xmlinc:
         file: "screenpart_WindowHeader.ymlinc"
         position: "0,0"
+        width: "$width"
+        height: "$height"
     - xmlinc:
         file: "screenpart_WindowFooter.ymlinc"
         position: "$window_inset_x,$height-62-6"
-        size: "$width-$window_inset_x-$window_inset_x,62"
+        width: "$width-$window_inset_x-$window_inset_x"
+        height: "62"

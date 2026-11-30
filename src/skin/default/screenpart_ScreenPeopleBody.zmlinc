@@ -48,7 +48,8 @@
                 - xmlinc:
                     file: "screenpart_Pager.ymlinc"
                     position: "0,e-25"
-                    size: "e,25"
+                    width: "e"
+                    height: "25"
                     connection: "list"
           - cell: {}
           # the cover

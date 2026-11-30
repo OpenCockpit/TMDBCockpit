@@ -1,6 +1,8 @@
 screen:
   name: "WindowBase"
   children:
+    - param: {name: "width"}
+    - param: {name: "height"}
     - eLabel:
         backgroundColor: "md_surface_container_high"
         cornerRadius: "$radius_window"

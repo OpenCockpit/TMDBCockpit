@@ -5,7 +5,8 @@ screen:
     - xmlinc:
         file: "screenpart_Window.ymlinc"
         position: "center"
-        size: "$window_full_width,$window_full_height"
+        width: "$window_full_width"
+        height: "$window_full_height"
         window_inset_x: "$window_full_body_x"
     - widget:
         cornerRadius: "$radius_window_inner"

@@ -44,6 +44,8 @@
                 - xmlinc:
                     file: "screenpart_MovieDetails.ymlinc"
                     position: "0,130"
+                    width: "e"
+                    height: "e"
           - cell: {}
           # the cover
           - cell:
