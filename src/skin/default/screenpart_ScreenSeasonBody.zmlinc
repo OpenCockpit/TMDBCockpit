@@ -6,7 +6,7 @@
     width: "$width"
     height: "$height"
     columns: [1310, "*", 520]
-    rows: [60, "*", 285, 5, 25]
+    rows: [60, "*", 285, 25]
     body:
       - row:
           # what was searched for
@@ -69,8 +69,6 @@
                     font: "$md_body_large"
                     name: "overview"
                     transparent: "1"
-      - row:
-          - cell: {colspan: 3}
       - row:
           # its pager
           - cell:

@@ -3,8 +3,9 @@
 - param: {name: "width"}
 - param: {name: "height"}
 - table:
-    columns: [120, 15, 360]
+    columns: [120, 360]
     rows: [150, 30, 30, 30, 30, 30, 30, 30, 30]
+    spacing: "15,0"
     body:
       - row:
           # the rating: the star, the rating on it, the votes under it
@@ -38,7 +39,6 @@
                     transparent: "1"
                     valign: "center"
                     zPosition: "2"
-          - cell: {}
           # the age rating
           - cell:
               children:
@@ -57,7 +57,6 @@
                     name: "year_txt"
                     noWrap: "1"
                     transparent: "1"
-          - cell: {}
           - cell:
               children:
                 - widget:
@@ -73,7 +72,6 @@
                     name: "country_txt"
                     noWrap: "1"
                     transparent: "1"
-          - cell: {}
           - cell:
               children:
                 - widget:
@@ -89,7 +87,6 @@
                     name: "runtime_txt"
                     noWrap: "1"
                     transparent: "1"
-          - cell: {}
           - cell:
               children:
                 - widget:
@@ -105,7 +102,6 @@
                     name: "votes_txt"
                     noWrap: "1"
                     transparent: "1"
-          - cell: {}
           - cell:
               children:
                 - widget:
@@ -121,7 +117,6 @@
                     name: "director_txt"
                     noWrap: "1"
                     transparent: "1"
-          - cell: {}
           - cell:
               children:
                 - widget:
@@ -137,7 +132,6 @@
                     name: "author_txt"
                     noWrap: "1"
                     transparent: "1"
-          - cell: {}
           - cell:
               children:
                 - widget:
@@ -153,7 +147,6 @@
                     name: "genre_txt"
                     noWrap: "1"
                     transparent: "1"
-          - cell: {}
           - cell:
               children:
                 - widget:
@@ -169,7 +162,6 @@
                     name: "studio_txt"
                     noWrap: "1"
                     transparent: "1"
-          - cell: {}
           - cell:
               children:
                 - widget:
