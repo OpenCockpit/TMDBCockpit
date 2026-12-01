@@ -1,14 +1,14 @@
 skin:
   children:
-    - xmlinc:
-        file: "globals.ymlinc"
-    - xmlinc:
-        file: "screen_ScreenMain.ymlinc"
-    - xmlinc:
-        file: "screen_ScreenMovie.ymlinc"
-    - xmlinc:
-        file: "screen_ScreenPeople.ymlinc"
-    - xmlinc:
-        file: "screen_ScreenPerson.ymlinc"
-    - xmlinc:
-        file: "screen_ScreenSeason.ymlinc"
+    - include:
+        file: "globals"
+    - include:
+        file: "screen_ScreenMain"
+    - include:
+        file: "screen_ScreenMovie"
+    - include:
+        file: "screen_ScreenPeople"
+    - include:
+        file: "screen_ScreenPerson"
+    - include:
+        file: "screen_ScreenSeason"

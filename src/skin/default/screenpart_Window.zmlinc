@@ -6,18 +6,18 @@ screen:
     - param: {name: "width"}
     - param: {name: "height"}
     - param: {name: "window_inset_x"}
-    - xmlinc:
-        file: "screenpart_WindowBase.ymlinc"
+    - include:
+        file: "screenpart_WindowBase"
         position: "0,0"
         width: "$width"
         height: "$height"
-    - xmlinc:
-        file: "screenpart_WindowHeader.ymlinc"
+    - include:
+        file: "screenpart_WindowHeader"
         position: "0,0"
         width: "$width"
         height: "$height"
-    - xmlinc:
-        file: "screenpart_WindowFooter.ymlinc"
+    - include:
+        file: "screenpart_WindowFooter"
         position: "$window_inset_x,$height-62-6"
         width: "$width-$window_inset_x-$window_inset_x"
         height: "62"

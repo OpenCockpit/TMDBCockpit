@@ -45,8 +45,8 @@
                                   font: "$md_body_large"
                                   flags: RT_HALIGN_LEFT|RT_VALIGN_CENTER
                                   value: 0
-                - xmlinc:
-                    file: "screenpart_Pager.ymlinc"
+                - include:
+                    file: "screenpart_Pager"
                     position: "0,e-25"
                     width: "e"
                     height: "25"

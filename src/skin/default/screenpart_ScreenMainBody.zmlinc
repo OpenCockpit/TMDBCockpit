@@ -28,7 +28,7 @@
                     itemCornerRadiusSelected: "$radius_item"
                     position: "0,0"
                     render: "Listbox"
-                    size: "e,eval(($height-60)/$list_item_height*$list_item_height)"
+                    size: "e,($height-60)/$list_item_height*$list_item_height"
                     source: "list"
                     children:
                       - convert:

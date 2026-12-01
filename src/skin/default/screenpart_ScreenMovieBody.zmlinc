@@ -41,8 +41,8 @@
           # the details of the movie
           - cell:
               children:
-                - xmlinc:
-                    file: "screenpart_MovieDetails.ymlinc"
+                - include:
+                    file: "screenpart_MovieDetails"
                     position: "0,130"
                     width: "e"
                     height: "e"

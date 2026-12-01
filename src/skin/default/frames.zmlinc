@@ -1,5 +1,5 @@
 # The windows of a screen: per frame its size, the padding between the surface of the window and its body, and the
-# body rectangle that follows from both. A screen includes screenpart_Window.ymlinc with size="$window_<frame>_width,
+# body rectangle that follows from both. A screen includes screenpart_Window with size: "$window_<frame>_width,
 # $window_<frame>_height" and its body at "$window_<frame>_body_x,$window_<frame>_body_y" in the size
 # "$window_<frame>_body_width,$window_<frame>_body_height".
 
@@ -8,7 +8,7 @@
     name: "window_surface_x"
     value: "2"
 # the distance of the header and of the footer from the left and from the right edge of the window: the one of the body
-# of the frame (window_<frame>_body_x), which every include of screenpart_Window.ymlinc passes as window_inset_x; the
+# of the frame (window_<frame>_body_x), which every include of screenpart_Window passes as window_inset_x; the
 # value here is the one the part is drawn with on its own (the preview of the part)
 - global:
     name: "window_inset_x"

@@ -1,15 +1,15 @@
-- xmlinc:
-    file: "colors.ymlinc"
-- xmlinc:
-    file: "fonts.ymlinc"
-- xmlinc:
-    file: "radii.ymlinc"
-- xmlinc:
-    file: "frames.ymlinc"
-- xmlinc:
-    file: "lists.ymlinc"
-- xmlinc:
-    file: "defaults.ymlinc"
+- include:
+    file: "colors"
+- include:
+    file: "fonts"
+- include:
+    file: "radii"
+- include:
+    file: "frames"
+- include:
+    file: "lists"
+- include:
+    file: "defaults"
 
 # symbolic colors: the selected entry of a list is the inverse selection of Google TV (light grey, with dark blue text)
 - global:

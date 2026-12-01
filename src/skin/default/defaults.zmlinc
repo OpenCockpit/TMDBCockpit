@@ -13,7 +13,7 @@
     children:
       # A screen: no border, and transparent. Its surface is the window frame it includes (rounded, so what is under the corners and around a
       # smaller window shows). A screen that draws its own surface, or has to hide what is under it, says backgroundColor itself. Only a screen
-      # that has a name: the screen entries of screens.ymlinc (key and image, the icon of a screen) are no screens, enigma2 reads nothing else of them.
+      # that has a name: the screen entries of screens.zmlinc (key and image, the icon of a screen) are no screens, enigma2 reads nothing else of them.
       - screen:
           if name:
             flags: "wfNoBorder"

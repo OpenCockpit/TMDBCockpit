@@ -25,8 +25,8 @@
           # the clock
           - cell:
               children:
-                - xmlinc:
-                    file: "screenpart_Clock.ymlinc"
+                - include:
+                    file: "screenpart_Clock"
                     position: "0,0"
                     width: "e"
                     height: "e"
