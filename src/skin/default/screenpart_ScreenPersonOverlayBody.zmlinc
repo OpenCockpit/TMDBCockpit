@@ -1,0 +1,27 @@
+# the content of the screen ScreenPerson besides its body
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*"]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    cornerRadius: "$radius_window_inner"
+                    name: "backdrop"
+                    position: "$window_surface_x,$window_header_height"
+                    scale: "1"
+                    size: "$window_full_width-2*$window_surface_x,$window_full_height-$window_surface_trim"
+                    zPosition: "-2"
+                - widget:
+                    alphaBlend: "1"
+                    cornerRadius: "$radius_window_inner"
+                    name: "backdropdim"
+                    position: "$window_surface_x,$window_header_height"
+                    size: "$window_full_width-2*$window_surface_x,$window_full_height-$window_surface_trim"
+                    transparent: "0"
+                    zPosition: "-1"
