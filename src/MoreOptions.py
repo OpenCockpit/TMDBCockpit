@@ -79,4 +79,4 @@ class MoreOptions():
                 else:
                     msg += _("No movie description available")
 
-            self.session.open(MessageBox, msg, type=MessageBox.TYPE_INFO)
+            self.session.open(MessageBox, msg, type=MessageBox.TYPE_INFO, timeout=3)
