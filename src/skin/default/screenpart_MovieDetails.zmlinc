@@ -1,0 +1,171 @@
+# the details of a movie: the rating (the star with the rating on it, the votes under it) and the age rating (FSK); under them a line
+# for each detail - its name, its value
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    columns: [120, 360]
+    rows: [150, 30, 30, 30, 30, 30, 30, 30, 30]
+    spacing: "15,0"
+    body:
+      - row:
+          # the rating: the star, the rating on it, the votes under it
+          - cell:
+              children:
+                - widget:
+                    alphatest: "blend"
+                    name: "star"
+                    position: "0,0"
+                    scale: "1"
+                    size: "100,100"
+                    zPosition: "0"
+                - widget:
+                    font: "$md_label_large"
+                    foregroundColor: "md_surface"
+                    halign: "center"
+                    name: "rating"
+                    noWrap: "1"
+                    position: "0,40"
+                    size: "100,30"
+                    transparent: "1"
+                    valign: "center"
+                    zPosition: "2"
+                - widget:
+                    font: "$md_label_large"
+                    halign: "center"
+                    name: "votes_brackets"
+                    noWrap: "1"
+                    position: "0,100"
+                    size: "100,30"
+                    transparent: "1"
+                    valign: "center"
+                    zPosition: "2"
+          # the age rating
+          - cell:
+              children:
+                - widget:
+                    alphatest: "blend"
+                    name: "fsklogo"
+                    position: "0,15"
+                    scale: "1"
+                    size: "100,100"
+                    zPosition: "2"
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "$md_label_large"
+                    name: "year_txt"
+                    noWrap: "1"
+                    transparent: "1"
+          - cell:
+              children:
+                - widget:
+                    font: "$md_label_large"
+                    name: "year"
+                    noWrap: "1"
+                    transparent: "1"
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "$md_label_large"
+                    name: "country_txt"
+                    noWrap: "1"
+                    transparent: "1"
+          - cell:
+              children:
+                - widget:
+                    font: "$md_label_large"
+                    name: "country"
+                    noWrap: "1"
+                    transparent: "1"
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "$md_label_large"
+                    name: "runtime_txt"
+                    noWrap: "1"
+                    transparent: "1"
+          - cell:
+              children:
+                - widget:
+                    font: "$md_label_large"
+                    name: "runtime"
+                    noWrap: "1"
+                    transparent: "1"
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "$md_label_large"
+                    name: "votes_txt"
+                    noWrap: "1"
+                    transparent: "1"
+          - cell:
+              children:
+                - widget:
+                    font: "$md_label_large"
+                    name: "votes"
+                    noWrap: "1"
+                    transparent: "1"
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "$md_label_large"
+                    name: "director_txt"
+                    noWrap: "1"
+                    transparent: "1"
+          - cell:
+              children:
+                - widget:
+                    font: "$md_label_large"
+                    name: "director"
+                    noWrap: "1"
+                    transparent: "1"
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "$md_label_large"
+                    name: "author_txt"
+                    noWrap: "1"
+                    transparent: "1"
+          - cell:
+              children:
+                - widget:
+                    font: "$md_label_large"
+                    name: "author"
+                    noWrap: "1"
+                    transparent: "1"
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "$md_label_large"
+                    name: "genre_txt"
+                    noWrap: "1"
+                    transparent: "1"
+          - cell:
+              children:
+                - widget:
+                    font: "$md_label_large"
+                    name: "genre"
+                    noWrap: "1"
+                    transparent: "1"
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "$md_label_large"
+                    name: "studio_txt"
+                    noWrap: "1"
+                    transparent: "1"
+          - cell:
+              children:
+                - widget:
+                    font: "$md_label_large"
+                    name: "studio"
+                    noWrap: "1"
+                    transparent: "1"

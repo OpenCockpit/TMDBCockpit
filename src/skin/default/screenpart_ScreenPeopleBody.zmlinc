@@ -1,0 +1,86 @@
+# TMDb, the people: what was searched for over the whole width; under it the list of the people with its pager, the
+# cover
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    padding: "24,24,24,14"
+    columns: [1350, "*"]
+    rows: [60, "*"]
+    body:
+      - row:
+          # what was searched for
+          - cell:
+              colspan: 2
+              children:
+                - widget:
+                    font: "$md_title_large"
+                    foregroundColor: "md_key_yellow"
+                    name: "searchinfo"
+                    transparent: "1"
+      - row:
+          # the list or the description, its pager
+          - cell:
+              children:
+                - table:
+                    columns: ["*"]
+                    rows: ["*", 25]
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - list:
+                                    backgroundColorSelected: "$backgroundColorSelected"
+                                    foregroundColorSelected: "$foregroundColorSelected"
+                                    itemCornerRadiusSelected: "$radius_item"
+                                    position: "0,0"
+                                    scrollbarMode: "showNever"
+                                    size: "e,18*$list_item_height"
+                                    source: "list"
+                                    converter: "COCTemplatedMultiContentEx"
+                                    fonts: ["$md_body_large"]
+                                    item:
+                                      height: "$list_item_height"
+                                      padding: "10,10"
+                                      columns: ["*"]
+                                      body:
+                                        - row:
+                                            - cell:
+                                                children:
+                                                  - text: {font: "$md_body_large", flags: RT_HALIGN_LEFT|RT_VALIGN_CENTER, value: 0}
+                      - row:
+                          - cell:
+                              children:
+                                - include:
+                                    file: "screenpart_Pager"
+                                    position: "0,0"
+                                    width: "e"
+                                    height: "25"
+                                    connection: "list"
+          # the cover
+          - cell:
+              halign: right
+              children:
+                - widget:
+                    alphatest: "blend"
+                    cornerRadius: "$radius_poster_large"
+                    name: "cover"
+                    scale: "1"
+                    size: "480,720"
+# the backdrop and its dimming layer over the whole surface of the window, the padding included
+- widget:
+    cornerRadius: "$radius_window_inner"
+    name: "backdrop"
+    position: "0,0"
+    scale: "1"
+    size: "$width,$height"
+    zPosition: "-2"
+- widget:
+    alphaBlend: "1"
+    cornerRadius: "$radius_window_inner"
+    name: "backdropdim"
+    position: "0,0"
+    size: "$width,$height"
+    transparent: "0"
+    zPosition: "-1"

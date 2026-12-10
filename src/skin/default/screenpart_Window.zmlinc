@@ -1,0 +1,23 @@
+# the frame of a window: its base (the canvas) and its header; the footer (the buttons) at the bottom, window_inset_x inside the window
+screen:
+  frame: "true"
+  name: "Window"
+  children:
+    - param: {name: "width"}
+    - param: {name: "height"}
+    - param: {name: "window_inset_x"}
+    - include:
+        file: "screenpart_WindowBase"
+        position: "0,0"
+        width: "$width"
+        height: "$height"
+    - include:
+        file: "screenpart_WindowHeader"
+        position: "0,0"
+        width: "$width"
+        height: "$height"
+    - include:
+        file: "screenpart_WindowFooter"
+        position: "$window_inset_x,$height-62-6"
+        width: "$width-$window_inset_x-$window_inset_x"
+        height: "62"

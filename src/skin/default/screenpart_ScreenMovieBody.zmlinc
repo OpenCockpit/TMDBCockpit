@@ -1,0 +1,92 @@
+# TMDb, a movie: what was searched for over the whole width; under it the description with its pager, the details
+# (screenpart_MovieDetails), the cover
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    padding: "24,24,24,14"
+    columns: [850, "*", 480]
+    rows: [60, "*"]
+    body:
+      - row:
+          # what was searched for
+          - cell:
+              colspan: 3
+              children:
+                - widget:
+                    font: "$md_title_large"
+                    foregroundColor: "md_key_yellow"
+                    name: "searchinfo"
+                    transparent: "1"
+      - row:
+          # the list or the description, its pager
+          - cell:
+              children:
+                - table:
+                    columns: ["*"]
+                    rows: ["*", 25]
+                    spacing: "0,10"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "$md_body_small"
+                                    name: "fulldescription"
+                                    position: "0,0"
+                                    scrollbarMode: "showNever"
+                                    size: "e,e"
+                                    transparent: "1"
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    addon: "COCPager"
+                                    backgroundColor: "md_surface"
+                                    conditional: "fulldescription"
+                                    connection: "fulldescription"
+                                    size: "e,e"
+                                    transparent: "1"
+          # the details of the movie
+          - cell:
+              children:
+                - table:
+                    columns: ["*"]
+                    rows: ["*"]
+                    padding: "25,15,130,0"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - include:
+                                    file: "screenpart_MovieDetails"
+                                    position: "0,0"
+                                    width: "e"
+                                    height: "e"
+          # the cover
+          - cell:
+              children:
+                - widget:
+                    alphatest: "blend"
+                    cornerRadius: "$radius_poster_large"
+                    name: "cover"
+                    position: "0,0"
+                    scale: "1"
+                    size: "480,720"
+# the backdrop and its dimming layer over the whole surface of the window, the padding included
+- widget:
+    cornerRadius: "$radius_window_inner"
+    name: "backdrop"
+    position: "0,0"
+    scale: "1"
+    size: "$width,$height"
+    zPosition: "-2"
+- widget:
+    alphaBlend: "1"
+    cornerRadius: "$radius_window_inner"
+    name: "backdropdim"
+    position: "0,0"
+    size: "$width,$height"
+    transparent: "0"
+    zPosition: "-1"

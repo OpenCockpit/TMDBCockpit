@@ -1,0 +1,16 @@
+screen:
+  name: "ScreenMovie"
+  children:
+    # the window, and the body over its whole surface: the body pads itself (24 px, 14 px at the bottom) and lays out its backdrop
+    # over the padding too
+    - include:
+        file: "screenpart_Window"
+        position: "center"
+        width: "$window_full_width"
+        height: "$window_full_height"
+        window_inset_x: "$window_full_body_x"
+    - include:
+        file: "screenpart_ScreenMovieBody"
+        position: "$window_surface_x,$window_header_height"
+        width: "$window_full_width-2*$window_surface_x"
+        height: "$window_full_height-$window_surface_trim"

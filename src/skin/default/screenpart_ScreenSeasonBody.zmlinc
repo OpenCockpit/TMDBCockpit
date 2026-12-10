@@ -1,0 +1,102 @@
+# TMDb, a season: what was searched for over the whole width; under it the list of the episodes with its pager, the
+# cover; under them the overview of the season with its pager over the whole width
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    padding: "24,24,24,14"
+    columns: [1310, "*"]
+    rows: [60, "*", 285, 25]
+    body:
+      - row:
+          # what was searched for
+          - cell:
+              colspan: 2
+              children:
+                - widget:
+                    font: "$md_title_large"
+                    foregroundColor: "md_key_yellow"
+                    name: "searchinfo"
+                    transparent: "1"
+      - row:
+          # the list or the description, its pager
+          - cell:
+              children:
+                - list:
+                    backgroundColorSelected: "$backgroundColorSelected"
+                    foregroundColorSelected: "$foregroundColorSelected"
+                    itemCornerRadiusSelected: "$radius_item"
+                    position: "0,0"
+                    size: "e,11*$list_item_height"
+                    source: "list"
+                    converter: "COCTemplatedMultiContentEx"
+                    fonts: ["$md_body_large"]
+                    item:
+                      height: "$list_item_height"
+                      padding: "10,10"
+                      columns: ["*"]
+                      body:
+                        - row:
+                            - cell:
+                                children:
+                                  - text: {font: "$md_body_large", flags: RT_HALIGN_LEFT|RT_VALIGN_CENTER, value: 0}
+                - table:
+                    columns: ["*"]
+                    rows: [25]
+                    padding: "0,0,500,0"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - include:
+                                    file: "screenpart_Pager"
+                                    position: "0,0"
+                                    width: "e"
+                                    height: "25"
+                                    connection: "list"
+          # the cover
+          - cell:
+              halign: right
+              children:
+                - widget:
+                    cornerRadius: "$radius_poster_large"
+                    name: "cover"
+                    scaleFlags: "scaleCenter"
+                    size: "520,520"
+      - row:
+          # the overview
+          - cell:
+              colspan: 2
+              children:
+                - widget:
+                    font: "$md_body_large"
+                    name: "overview"
+                    transparent: "1"
+      - row:
+          # its pager
+          - cell:
+              colspan: 2
+              children:
+                - widget:
+                    addon: "COCPager"
+                    backgroundColor: "md_surface"
+                    conditional: "overview"
+                    connection: "overview"
+                    transparent: "1"
+# the backdrop and its dimming layer over the whole surface of the window, the padding included
+- widget:
+    cornerRadius: "$radius_window_inner"
+    name: "backdrop"
+    position: "0,0"
+    scale: "1"
+    size: "$width,$height"
+    zPosition: "-2"
+- widget:
+    alphaBlend: "1"
+    cornerRadius: "$radius_window_inner"
+    name: "backdropdim"
+    position: "0,0"
+    size: "$width,$height"
+    transparent: "0"
+    zPosition: "-1"

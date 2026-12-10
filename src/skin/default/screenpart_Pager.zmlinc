@@ -1,0 +1,17 @@
+# The page indicator of a list (Pager addon). The includer places it with position= and size= (at the bottom edge of the
+# body: position "0,$height-25", size "$width,25") and names the list or label it follows with connection=.
+#
+# pager_max_pages: the number of pages of a list up to which the indicator shows a dot for each page (the Pager addon itself has 10
+# when a skin does not say). A list with more pages says so with pager_max_pages: "..." on the include of its indicator, for that indicator only.
+- param: {name: "connection"}
+- param: {name: "pager_max_pages", default: "20"}
+- param: {name: "width"}
+- param: {name: "height"}
+
+- widget:
+    addon: "Pager"
+    conditional: "$connection"
+    connection: "$connection"
+    maxPages: "$pager_max_pages"
+    position: "0,0"
+    size: "$width,$height"
