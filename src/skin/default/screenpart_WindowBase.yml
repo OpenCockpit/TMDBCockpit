@@ -1,0 +1,17 @@
+screen:
+  name: "WindowBase"
+  children:
+    - param: {name: "size"}
+    # the corner radius of the outer panel; the full window (the whole screen) has none
+    - param: {name: "window_radius", default: "$radius_window"}
+    - eLabel:
+        backgroundColor: "md_surface_container_high"
+        cornerRadius: "$window_radius"
+        size: "$width,$height-20"
+        zPosition: "-11"
+    - eLabel:
+        backgroundColor: "md_surface"
+        cornerRadius: "$radius_window_inner"
+        position: "2,$window_header_height"
+        size: "$width-4,$height-$window_surface_trim"
+        zPosition: "-10"
