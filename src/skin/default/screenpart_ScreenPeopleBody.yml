@@ -36,7 +36,7 @@
                                     scrollbarMode: "showNever"
                                     size: "e,18*$list_item_height"
                                     source: "list"
-                                    converter: "COCTemplatedMultiContentEx"
+                                    converter: "TemplatedMultiContent"
                                     fonts: ["$md_body_large"]
                                     item:
                                       height: "$list_item_height"
