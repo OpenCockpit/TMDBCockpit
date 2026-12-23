@@ -57,6 +57,10 @@
 - global:
     name: "radius_bar_lcd"
     value: "10"
+# the progress bars of the scan screens: 22 high, so their ends are fully round
+- global:
+    name: "radius_bar_scan"
+    value: "11"
 - global:
     name: "radius_panel_large"
     value: "12"
