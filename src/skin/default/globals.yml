@@ -1,0 +1,33 @@
+- include:
+    file: "colors"
+- include:
+    file: "fonts"
+- include:
+    file: "radii"
+- include:
+    file: "frames"
+- include:
+    file: "lists"
+- include:
+    file: "defaults"
+
+# symbolic colors: the selected entry of a list is the inverse selection of Google TV (light grey, with dark blue text)
+- global:
+    name: "backgroundColorSelected"
+    value: "md_inverse_surface"
+- global:
+    name: "foregroundColorSelected"
+    value: "md_inverse_on_surface"
+
+# the key icons of the button bar (screenpart_ButtonsBar); MaterialSkinCockpit has them in its own skin directory
+- global:
+    name: "buttons_dir"
+    value: "/usr/lib/enigma2/python/Plugins/Extensions/%PLUGIN%/skin/images/buttons"
+
+# screen sizes
+- global:
+    name: "title_height"
+    value: "55"
+- global:
+    name: "footer_height"
+    value: "55"
