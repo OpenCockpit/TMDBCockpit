@@ -26,7 +26,7 @@
                     backgroundColorSelected: "$backgroundColorSelected"
                     foregroundColorSelected: "$foregroundColorSelected"
                     itemCornerRadiusSelected: "$radius_item"
-                    size: "e,11*$list_item_height"
+                    size: "100%,11*$list_item_height"
                     source: "list"
                     converter: "TemplatedMultiContent"
                     fonts: ["$md_body_large"]
@@ -49,8 +49,7 @@
                               children:
                                 - include:
                                     file: "screenpart_Pager"
-                                    position: "0,0"
-                                    size: "e,25"
+                                    size: "100%,25"
                                     connection: "list"
           # the cover
           - cell:

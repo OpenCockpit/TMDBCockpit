@@ -8,13 +8,9 @@ screen:
     - param: {name: "window_radius", default: "$radius_window"}
     - include:
         file: "screenpart_WindowBase"
-        position: "0,0"
-        size: "$size"
         window_radius: "$window_radius"
     - include:
         file: "screenpart_WindowHeader"
-        position: "0,0"
-        size: "$size"
     - include:
         file: "screenpart_WindowFooter"
         position: "$window_inset_x,$height-62-6"

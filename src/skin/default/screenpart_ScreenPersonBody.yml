@@ -33,7 +33,6 @@
                                     font: "$md_body_small"
                                     name: "fulldescription"
                                     scrollbarMode: "showNever"
-                                    size: "e,e"
                                     transparent: "1"
                       - row:
                           - cell:
@@ -43,7 +42,6 @@
                                     backgroundColor: "md_surface"
                                     conditional: "fulldescription"
                                     connection: "fulldescription"
-                                    size: "e,e"
                                     transparent: "1"
           # the cover
           - cell:

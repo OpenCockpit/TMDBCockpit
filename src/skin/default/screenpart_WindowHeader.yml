@@ -16,7 +16,6 @@
                 - eLabel:
                     backgroundColor: "md_surface_container_high"
                     position: "0,1"
-                    size: "e,e"
                     zPosition: "19"
                 - widget:
                     addon: "ScreenHeader"
@@ -26,8 +25,6 @@
               children:
                 - include:
                     file: "screenpart_Clock"
-                    position: "0,0"
-                    size: "e,e"
                     clock_background: "md_surface_container_low"
                     clock_font: "$md_headline_small_emphasized"
           - cell: {}

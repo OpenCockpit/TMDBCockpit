@@ -34,7 +34,6 @@
                                     font: "$md_body_small"
                                     name: "fulldescription"
                                     scrollbarMode: "showNever"
-                                    size: "e,e"
                                     transparent: "1"
                       - row:
                           - cell:
@@ -44,7 +43,6 @@
                                     backgroundColor: "md_surface"
                                     conditional: "fulldescription"
                                     connection: "fulldescription"
-                                    size: "e,e"
                                     transparent: "1"
           # the details of the movie
           - cell:
@@ -59,8 +57,6 @@
                               children:
                                 - include:
                                     file: "screenpart_MovieDetails"
-                                    position: "0,0"
-                                    size: "e,e"
           # the cover
           - cell:
               children:

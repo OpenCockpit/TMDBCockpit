@@ -33,7 +33,7 @@
                                     backgroundColorSelected: "$backgroundColorSelected"
                                     foregroundColorSelected: "$foregroundColorSelected"
                                     itemCornerRadiusSelected: "$radius_item"
-                                    size: "e,($height-38-60)/$list_item_height*$list_item_height"
+                                    size: "100%,($height-38-60)/$list_item_height*$list_item_height"
                                     source: "list"
                                     converter: "TemplatedMultiContent"
                                     fonts: ["$md_body_large"]
@@ -54,7 +54,6 @@
                                     backgroundColor: "md_surface"
                                     conditional: "pages"
                                     connection: "pages"
-                                    size: "e,e"
                                     transparent: "1"
           # the cover
           - cell:
@@ -74,7 +73,6 @@
                                     cornerRadius: "$radius_poster_large"
                                     name: "cover"
                                     scale: "1"
-                                    size: "e,e"
                       - row:
                           - cell:
                               halign: center
@@ -83,7 +81,7 @@
                                     alphatest: "blend"
                                     pixmap: "~/../images/tmdb.png"
                                     scale: "1"
-                                    size: "350,e"
+                                    size: "350,100%"
 # the backdrop and its dimming layer over the whole surface of the window, the padding included
 - widget:
     cornerRadius: "$radius_window_inner"
