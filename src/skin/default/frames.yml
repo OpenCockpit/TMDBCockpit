@@ -246,3 +246,18 @@
 - global:
     name: "window_wizard_body_height"
     value: "$window_wizard_height-$window_wizard_trim_y"
+
+# a body of two parts (screenpart_SplitBody): the two parts fill the surface of the window in its color (panel_color), up to its edges; the
+# gap between them has the color of the header and the footer. panel_padding is the distance of the content from the gap.
+- global:
+    name: "panel_color"
+    value: "md_surface"
+- global:
+    name: "panel_gap_color"
+    value: "md_surface_container_high"
+- global:
+    name: "panel_padding"
+    value: "12"
+- global:
+    name: "panel_gap"
+    value: "12"

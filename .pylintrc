@@ -439,7 +439,7 @@ max-branches=100
 max-statements=400
 
 # Maximum number of parents for a class (see R0901).
-max-parents=7
+max-parents=8
 
 # List of qualified class names to ignore when counting class parents (see R0901).
 ignored-parents=

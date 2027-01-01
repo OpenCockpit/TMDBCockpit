@@ -45,7 +45,11 @@
                                         - row:
                                             - cell:
                                                 children:
-                                                  - text: {font: "$md_body_large", flags: RT_HALIGN_LEFT|RT_VALIGN_CENTER, value: 0}
+                                                  - text:
+                                                      font: "$md_body_large"
+                                                      halign: "left"
+                                                      valign: "center"
+                                                      value: 0
                       - row:
                           - cell:
                               children:
